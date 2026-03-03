@@ -1,7 +1,7 @@
 <a id="Contents"></a>
 
 # File and archive manager
-# 3.0.6644.0 x64
+# 3.0.6652.0 x64
 # Copyright © 1996-2000 Eugene Roshal
 # Copyright © 2000-2026 Far Group
 
@@ -105,6 +105,7 @@ previous size.
 
 **Far** is a text mode file and archive manager for Windows. It supports
 **long file names** and provides a wide set of file and folder operations.
+
 **Far** is **freeware** and **open source** software distributed under the
 revised BSD [license](#License).
 
@@ -331,7 +332,7 @@ See also the list of [macro keys](#KeyMacroMenuList), available in the menus.
 | Restore default panels width | `Ctrl+Numpad5` |
 | Restore default panels height | `Ctrl+Alt+Numpad5` |
 | Show/Hide functional key bar at the bottom line. | `Ctrl+B` |
-| Toggle total and free size show mode<br>in bytes (if possible) or with size suffixes K/M/G/T | `Ctrl+Shift+S` |
+| Toggle total and free size show mode in bytes (if possible) or with size suffixes K/M/G/T | `Ctrl+Shift+S` |
 
 
 ### File panel commands
@@ -342,8 +343,8 @@ See also the list of [macro keys](#KeyMacroMenuList), available in the menus.
 | Select group | `Gray +` |
 | Deselect group | `Gray -` |
 | Invert selection | `Gray *` |
-| Select files with the same extension as the<br>current file | `Ctrl+<Gray +>` |
-| Deselect files with the same extension as the<br>current file | `Ctrl+<Gray ->` |
+| Select files with the same extension as the current file | `Ctrl+<Gray +>` |
+| Deselect files with the same extension as the current file | `Ctrl+<Gray ->` |
 | Invert selection including folders | `Ctrl+<Gray *>` |
 | Select files with the same name as the current file | `Alt+<Gray +>` |
 | Deselect files with the same name as the current file | `Alt+<Gray ->` |
@@ -605,7 +606,7 @@ insert the local name of the file with [symbolic links](#HardSymLink) expanded.
 |---|---|
 | Context help | `F1` |
 | Show [user menu](#UserMenu) | `F2` |
-| View<br>If pressed on a file, `Numpad5` and `F3` invoke [internal](#Viewer),<br>external or [associated](#FileAssoc) viewer, depending upon the file type and<br>[Viewer settings](#ViewerSettings). | `Ctrl+Shift+F3, Numpad5, F3` |
+| View<br>If pressed on a file, `Numpad5` and `F3` invoke [internal](#Viewer), external or [associated](#FileAssoc) viewer, depending upon the file type and<br>[Viewer settings](#ViewerSettings). | `Ctrl+Shift+F3, Numpad5, F3` |
 
 
 | | |
@@ -620,15 +621,15 @@ insert the local name of the file with [symbolic links](#HardSymLink) expanded.
 
 | | |
 |---|---|
-| `F4` | invokes [internal](#Editor), external or [associated](#FileAssoc)<br>editor, depending upon the file type and [external editor settings](#EditorSettings). |
+| `F4` | invokes [internal](#Editor), external or [associated](#FileAssoc) editor, depending upon the file type and [external editor settings](#EditorSettings). |
 | `Ctrl+Shift+F4` | always calls internal editor ignoring file associations. |
 | `F4` | and `Ctrl+Shift+F4` for directories invoke the change file<br>[attributes](#FileAttrDlg) dialog. |
 
 
 | | |
 |---|---|
-| [Copy](#CopyFiles)<br>Copies files and folders. If you wish to create the destination folder<br>before copying, terminate the name with a backslash. | `F5` |
-| [Rename or move](#CopyFiles)<br>Moves or renames files and folders. If you wish to create the destination<br>folder before moving, terminate the name with a backslash. | `F6` |
+| [Copy](#CopyFiles)<br>Copies files and folders. If you wish to create the destination folder before copying, terminate the name with a backslash. | `F5` |
+| [Rename or move](#CopyFiles)<br>Moves or renames files and folders. If you wish to create the destination folder before moving, terminate the name with a backslash. | `F6` |
 | [Create new folder](#MakeFolder) | `F7` |
 | [Delete](#DeleteFile) | `Shift+Del, Shift+F8, F8` |
 | [Wipe](#DeleteFile) | `Alt+Del` |
@@ -637,13 +638,13 @@ insert the local name of the file with [symbolic links](#HardSymLink) expanded.
 | Show [plugin](#Plugins) commands | `F11` |
 | Change the current drive for left panel | `Alt+F1` |
 | Change the current drive for right panel | `Alt+F2` |
-| Internal/external viewer<br>If the internal viewer is used by default, invokes the external viewer<br>specified in the [Viewer settings](#ViewerSettings) or the [associated viewer program](#FileAssoc)<br>for the file type. If the external viewer is used by default, invokes the<br>internal viewer. | `Alt+F3` |
-| Internal/external editor<br>If the internal editor is used by default, invokes the external editor<br>specified in the [settings](#EditorSettings) or the [associated editor program](#FileAssoc)<br>for the file type. If the external editor is used by default, invokes the<br>internal editor. | `Alt+F4` |
-| Print files<br>If the "Print Manager" plugin is installed then the printing of<br>the selected files will be carried out using that plugin,<br>otherwise by using internal facilities. | `Alt+F5` |
-| Create [file links](#HardSymLink) (NTFS only)<br>Using hard file links you can have several different file names referring<br>to the same data. | `Alt+F6` |
+| Internal/external viewer<br>If the internal viewer is used by default, invokes the external viewer specified in the [Viewer settings](#ViewerSettings) or the [associated viewer program](#FileAssoc) for the file type. If the external viewer is used by default, invokes the internal viewer. | `Alt+F3` |
+| Internal/external editor<br>If the internal editor is used by default, invokes the external editor specified in the [settings](#EditorSettings) or the [associated editor program](#FileAssoc) for the file type. If the external editor is used by default, invokes the internal editor. | `Alt+F4` |
+| Print files<br>If the "Print Manager" plugin is installed then the printing of the selected files will be carried out using that plugin, otherwise by using internal facilities. | `Alt+F5` |
+| Create [file links](#HardSymLink) (NTFS only)<br>Using hard file links you can have several different file names referring to the same data. | `Alt+F6` |
 | Perform [find file](#FindFile) command | `Alt+F7` |
 | Display [commands history](#History) | `Alt+F8` |
-| Toggles the size of the Far console window<br>In the windowed mode, toggles between the current size and the maximum<br>possible size of a console window. In the fullscreen mode, `Alt+F9` toggles the<br>screen height between 25 and 50 lines. See [Interface.AltF9](#Interface.AltF9) for details. | `Alt+F9` |
+| Toggles the size of the Far console window<br>In the windowed mode, toggles between the current size and the maximum possible size of a console window. In the fullscreen mode, `Alt+F9` toggles the screen height between 25 and 50 lines. See [Interface.AltF9](#Interface.AltF9) for details. | `Alt+F9` |
 | Configure [plugins](#Plugins). | `Alt+Shift+F9` |
 | Perform [find folder](#FindFolder) command | `Alt+F10` |
 | Display [file view and edit history](#HistoryViews) | `Alt+F11` |
@@ -651,9 +652,9 @@ insert the local name of the file with [symbolic links](#HardSymLink) expanded.
 | Add files to archive | `Shift+F1` |
 | Extract files from archive | `Shift+F2` |
 | Perform archive managing commands | `Shift+F3` |
-| Edit [new file](#FileOpenCreate)<br>When a new file is opened, the same code page is used as in the last opened<br>editor. If the editor is opened for the first time in the current Far session,<br>the default code page is used. | `Shift+F4` |
+| Edit [new file](#FileOpenCreate)<br>When a new file is opened, the same code page is used as in the last opened editor. If the editor is opened for the first time in the current Far session, the default code page is used. | `Shift+F4` |
 | Copy file under cursor | `Shift+F5` |
-| Rename or move file under cursor<br>For folders: if the specified path (absolute or relative) points to an<br>existing folder, the source folder is moved inside that folder. Otherwise the<br>folder is renamed/moved to the new path.<br>E.g. when moving `c:\folder1\` to `d:\folder2\`:<br>- if `d:\folder2\` exists, contents of `c:\folder1\` is<br>moved into `d:\folder2\folder1\`;<br>- otherwise contents of `c:\folder1\` is moved into the<br>newly created `d:\folder2\`. | `Shift+F6` |
+| Rename or move file under cursor<br>For folders: if the specified path (absolute or relative) points to an existing folder, the source folder is moved inside that folder. Otherwise the folder is renamed/moved to the new path.<br>E.g. when moving `c:\folder1\` to `d:\folder2\`:<br>- if `d:\folder2\` exists, contents of `c:\folder1\` is moved into `d:\folder2\folder1\`;<br>- otherwise contents of `c:\folder1\` is moved into the newly created `d:\folder2\`. | `Shift+F6` |
 | [Delete file](#DeleteFile) under cursor | `Shift+F8` |
 | Save configuration | `Shift+F9` |
 | Selects last executed menu item | `Shift+F10` |
@@ -670,12 +671,12 @@ Pressing `Shift+Enter` on "`..`" opens the current directory in the Explorer.
 | | |
 |---|---|
 | Change to the root folder | `Ctrl+\` |
-| Change folder, enter an archive<br>(including an SFX archive)<br>If the cursor points to a directory, pressing `Ctrl+PgDn` changes to that<br>directory. If the cursor points to a file, then, depending on the file type,<br>an [associated command](#FileAssoc) is executed or the archive is opened. | `Ctrl+[Shift+]PgDn` |
+| Change folder, enter an archive<br>(including an SFX archive)<br>If the cursor points to a directory, pressing `Ctrl+PgDn` changes to that directory. If the cursor points to a file, then, depending on the file type, an [associated command](#FileAssoc) is executed or the archive is opened. | `Ctrl+[Shift+]PgDn` |
 
 
 | | |
 |---|---|
-| `Ctrl+Shift+PgDn` | always opens the archive, regardless of the associated<br>command configuration. |
+| `Ctrl+Shift+PgDn` | always opens the archive, regardless of the associated command configuration. |
 
 
 | | |
@@ -1085,7 +1086,7 @@ Default view modes of the file panel are:
 | **Medium** | File names are displayed within two columns. |
 | **Full** | Name, size, date and time of the file are displayed. |
 | **Wide** | File names and sizes are displayed. |
-| **Detailed** | File names, sizes, allocation sizes, last write,<br>creation, access time and attributes are displayed. Fullscreen mode. |
+| **Detailed** | File names, sizes, allocation sizes, last write, creation, access time and attributes are displayed. Fullscreen mode. |
 | **Descriptions** | File names and [file descriptions](#FileDiz) |
 | **Long** | File names, sizes and descriptions. Fullscreen mode.<br>**descriptions** |
 | **File owners** | File names, sizes and owners. |
@@ -1372,7 +1373,7 @@ respectively. These menus include the following items:
 | **Medium** | Display files within two columns. |
 | **Full** | Display file name, size, date and time. |
 | **Wide** | Display file name and size. |
-| **Detailed** | Display file name, size, allocation size,<br>last write, creation and access time, attributes. Fullscreen mode. |
+| **Detailed** | Display file name, size, allocation size, last write, creation and access time, attributes. Fullscreen mode. |
 | **Descriptions** | File name and [file description](#FileDiz). |
 | **Long descriptions** | File name, size and description. Fullscreen mode. |
 | **File owners** | File name, size and owner. |
@@ -1403,7 +1404,7 @@ See also: common [menu](#MenuCmd) keyboard commands.
 | **Link** | Create [file links](#HardSymLink). |
 | **Make folder** | [Create](#MakeFolder) new folder. |
 | **Delete** | Delete files and folders. |
-| **Wipe** | Wipe files and folders. Before file deletion<br>its data are overwritten with zeros, after which the file is truncated and renamed to<br>a temporary name. |
+| **Wipe** | Wipe files and folders. Before file deletion its data are overwritten with zeros, after which the file is truncated and renamed to a temporary name. |
 | **Add to archive** | Add selected files to an archive. |
 | **Extract files** | Extract selected files from an archive. |
 | **Archive commands** | Perform archive managing commands. |
@@ -1413,7 +1414,7 @@ See also: common [menu](#MenuCmd) keyboard commands.
 | **Select group** | [Select](#SelectFiles) a group of files with a wildcard. |
 | **Deselect group** | [Deselect](#SelectFiles) a group of files with a wildcard. |
 | **Invert selection** | [Invert](#SelectFiles) current file selection. |
-| **Restore selection** | [Restore](#SelectFiles) previous file selection after file<br>processing or group select operation. |
+| **Restore selection** | [Restore](#SelectFiles) previous file selection after file processing or group select operation. |
 
 
 Some commands from this menu are also described in the
@@ -1427,10 +1428,10 @@ See also: common [menu](#MenuCmd) keyboard commands.
 
 | | |
 |---|---|
-| **Find file** | Search for files in the folders tree,<br>wildcards can be used.<br>See [Find file](#FindFile) for more info. |
+| **Find file** | Search for files in the folders tree, wildcards can be used.<br>See [Find file](#FindFile) for more info. |
 | **History** | Display the previous commands.<br>See [History](#History) for more info. |
 | **Video mode** | Switch between 25 and 50 lines on the screen. |
-| **Find folder** | Search for a folder in the folders<br>tree. See [Find folder](#FindFolder) for more info. |
+| **Find folder** | Search for a folder in the folders tree. See [Find folder](#FindFolder) for more info. |
 | **File view history** | Display [file view and edit history](#HistoryViews). |
 | **Folders history** | Display folders [changing history](#HistoryFolders). |
 
@@ -1444,12 +1445,12 @@ without changing its position.
 |---|---|
 | **Swap panels** | Swap left and right panels. |
 | **Panels On/Off** | Show/hide both panels. |
-| **Compare folders** | Compare contents of folders.<br>See [Compare folders](#CompFolders) for the<br>detailed description. |
-| **Edit user menu** | Allows to edit main or local [user menu](#UserMenu).<br>You can press `Ins` to insert, `Del` to delete<br>and `F4` to edit menu records. |
-| **File associations** | Displays the list of [file associations](#FileAssoc).<br>You can press `Ins` to insert, `Del` to delete<br>and `F4` to edit file associations. |
+| **Compare folders** | Compare contents of folders.<br>See [Compare folders](#CompFolders) for the detailed description. |
+| **Edit user menu** | Allows to edit main or local [user menu](#UserMenu).<br>You can press `Ins` to insert, `Del` to delete and `F4` to edit menu records. |
+| **File associations** | Displays the list of [file associations](#FileAssoc).<br>You can press `Ins` to insert, `Del` to delete and `F4` to edit file associations. |
 | **Folder shortcuts** | Displays current [folder shortcuts](#FolderShortcuts). |
 | **Edit sort groups** | Allows to edit user defined [sort groups](#SortGroups). |
-| **File panel filter** | Allows to control file panel contents.<br>See [filters menu](#FiltersMenu) for the detailed<br>description. |
+| **File panel filter** | Allows to control file panel contents.<br>See [filters menu](#FiltersMenu) for the detailed description. |
 | **Plugin commands** | Show [plugin commands](#Plugins) list. |
 | **Screens list** | Show open [screens list](#ScrSwitch). |
 | **Task list** | Shows [active tasks list](#TaskList). |
@@ -1466,7 +1467,7 @@ See also: common [menu](#MenuCmd) keyboard commands.
 |---|---|
 | **System settings** | Shows [System settings](#SystemSettings) dialog. |
 | **Panel settings** | Shows [Panel settings](#PanelSettings) dialog. |
-| **Tree settings** | Shows [Tree settings](#TreeSettings) dialog.<br>Available only if [Panel.Tree.TurnOffCompletely](#Panel.Tree.TurnOffCompletely)<br>parameter in [far:config](#FarConfig) is set to “false.” |
+| **Tree settings** | Shows [Tree settings](#TreeSettings) dialog.<br>Available only if [Panel.Tree.TurnOffCompletely](#Panel.Tree.TurnOffCompletely) parameter in [far:config](#FarConfig) is set to “false.” |
 | **Interface settings** | Shows [Interface settings](#InterfSettings) dialog. |
 | **Languages** | Select main and help language.<br>Use "Save setup" to save selected languages.<br>You can [customize UI elements](#CustomizingUI) to you needs and taste. |
 | **Plugins** | Shows ["Plugins configuration"](#PluginsConfig) dialog.<br>**configuration** |
@@ -1477,7 +1478,7 @@ See also: common [menu](#MenuCmd) keyboard commands.
 | **AutoComplete settings** | Shows [AutoComplete settings](#AutoCompleteSettings) dialog. |
 | **InfoPanel settings** | Shows [InfoPanel settings](#InfoPanelSettings) dialog. |
 | **Groups of file masks** | Shows [Groups of file masks](#MaskGroupsSettings) dialog. |
-| **Confirmations** | Shows dialog to turn on or off [confirmations](#ConfirmDlg)<br>of some operations. |
+| **Confirmations** | Shows dialog to turn on or off [confirmations](#ConfirmDlg) of some operations. |
 | **File panel modes** | Shows [Edit panel modes](#PanelViewModes) dialog. |
 | **File descriptions** | [File descriptions](#FileDiz) list names and update mode. |
 | **Folder description** | Shows [Folder description files](#FolderDiz) dialog.<br>**files** |
@@ -1487,7 +1488,7 @@ See also: common [menu](#MenuCmd) keyboard commands.
 | **Colors** | Shows the [Color groups](#ColorGroups) menu. |
 | **Files highlighting** | Shows [Files highlighting](#Highlight) and sort groups |
 | **and sort groups** | dialog. |
-| **Save setup** | Save current configuration, colors and<br>screen layout. |
+| **Save setup** | Save current configuration, colors and screen layout. |
 
 
 See also: common [menu](#MenuCmd) keyboard commands.
@@ -1771,10 +1772,10 @@ During or after search the following buttons are available:
 | | |
 |---|---|
 | **New search** | Start new search session. |
-| **Go to** | Breaks current search, changes panel folder<br>and moves cursor to the selected file. |
-| **View** | View selected file. If search is not completed,<br>it will continue in the background while the file<br>is viewed. |
-| **Panel** | Create a temporary panel and fill it with the<br>results of the last file search. |
-| **Stop** | Break current search. Available while search<br>is in progress. |
+| **Go to** | Breaks current search, changes panel folder and moves cursor to the selected file. |
+| **View** | View selected file. If search is not completed, it will continue in the background while the file is viewed. |
+| **Panel** | Create a temporary panel and fill it with the results of the last file search. |
+| **Stop** | Break current search. Available while search is in progress. |
 | **Cancel** | Close the search dialog. |
 
 
@@ -1796,7 +1797,7 @@ depending on file type and [Viewer settings](#ViewerSettings).
 
 | | |
 |---|---|
-| `F4` | or `Alt+F4` invokes [internal](#Editor), external or [associated](#FileAssoc) editor,<br>depending on file type and [Editor settings](#EditorSettings). |
+| `F4` | or `Alt+F4` invokes [internal](#Editor), external or [associated](#FileAssoc) editor, depending on file type and [Editor settings](#EditorSettings). |
 | `Ctrl+Shift+F4` | always invokes internal editor regardless of file associations. |
 
 
@@ -2194,7 +2195,7 @@ The following special symbols can be used in [associated commands](#FileAssoc),
 | `!!` | The ‘!’ character |
 | `!` | Long file name without extension |
 | `!~` | Short file name without extension |
-| ``!` `` | Long extension without file name (ext) |
+| `` !` `` | Long extension without file name (ext) |
 | ``!`~`` | Short extension without file name (ext) |
 | `!.!` | Long file name with extension |
 | `!-!` | Short file name with extension |
@@ -2590,18 +2591,18 @@ Can contain any text, including environment variables (e.g. "%USERDOMAIN%\%USERN
 | | |
 |---|---|
 | **History in dialog** | Keep history in edit controls of some |
-| **edit controls** | Far dialogs. The previous strings history<br>list can be activated with the mouse or using |
-| `Ctrl+Up` | and `Ctrl+Down`. If you do not wish<br>to track such history, for example due to<br>security reasons, switch this option off. |
+| **edit controls** | Far dialogs. The previous strings history list can be activated with the mouse or using |
+| `Ctrl+Up` | and `Ctrl+Down`. If you do not wish to track such history, for example due to security reasons, switch this option off. |
 | **Persistent blocks** | Do not remove block selection after moving |
-| **in edit controls** | the cursor in dialog edit controls and<br>command line. |
+| **in edit controls** | the cursor in dialog edit controls and command line. |
 | **Del removes blocks** | If a block is selected, pressing Del will |
-| **in edit controls** | not remove the character under cursor, but<br>this block. |
+| **in edit controls** | not remove the character under cursor, but this block. |
 | **AutoComplete** | Allows to use the AutoComplete function |
-| **in edit controls** | in edit controls that have a history list<br>or in combo boxes. When the option is<br>disabled, you can use the `Ctrl+End` key<br>to autocomplete a line. The autocomplete<br>feature is disabled while a macro is<br>being recorded or executed. |
+| **in edit controls** | in edit controls that have a history list or in combo boxes. When the option is disabled, you can use the `Ctrl+End` key to autocomplete a line. The autocomplete feature is disabled while a macro is being recorded or executed. |
 | **Backspace deletes** | If the option is on, pressing `BackSpace` |
-| **unchanged text** | in an unchanged edit string deletes<br>the entire text, as if `Del` had been<br>pressed. |
+| **unchanged text** | in an unchanged edit string deletes the entire text, as if `Del` had been pressed. |
 | **Mouse click outside** | **Right/left mouse click** outside a dialog |
-| **a dialog closes it** | closes the dialog (see [Common](#MiscCmd)).<br>This option allows to switch off this<br>functionality. |
+| **a dialog closes it** | closes the dialog (see [Common](#MiscCmd)).<br>This option allows to switch off this functionality. |
 
 
 See also the list of [macro keys](#KeyMacroDialogList), available in dialogs.
@@ -2813,8 +2814,8 @@ The following additional keys work in **dump** and **hex** modes:
 
 | | |
 |---|---|
-| `Ctrl+Left` | Shift all characters (**dump** mode) or bytes (**hex** mode) to the right<br>moving the last character (byte) of a row to the first position of the next row |
-| `Ctrl+Right` | Shift all characters (**dump** mode) or bytes (**hex** mode) to the left<br>moving the first character (byte) of a row to the last position of the previous row |
+| `Ctrl+Left` | Shift all characters (**dump** mode) or bytes (**hex** mode) to the right moving the last character (byte) of a row to the first position of the next row |
+| `Ctrl+Right` | Shift all characters (**dump** mode) or bytes (**hex** mode) to the left moving the first character (byte) of a row to the last position of the previous row |
 
 
 The following additional keys work in **hex mode**:
@@ -2843,7 +2844,7 @@ Viewer commands
 | `F8` | Switch between OEM and ANSI code pages |
 | `Shift+F8` | Select code page using the [Code pages](#CodePagesMenu) menu |
 | `Alt+F8` | [Change current position](#ViewerGotoPos) |
-| `Alt+F9` | Maximize or restore the size of the Far console window;<br>see also [Interface.AltF9](#Interface.AltF9) |
+| `Alt+F9` | Maximize or restore the size of the Far console window; see also [Interface.AltF9](#Interface.AltF9) |
 | `Alt+Shift+F9` | Open [Viewer settings](#ViewerSettings) dialog |
 | `Numpad5,F3,F10,Esc` | Quit viewer |
 | `Ctrl+F10` | Jump to the current file on the active file panel |
@@ -2862,7 +2863,7 @@ Viewer commands
 | `LeftCtrl+0…9` | Go to bookmark 0…9 |
 | `Ctrl+Ins, Ctrl+C` | Copy the selected text to the clipboard.<br>The text can be selected manually or as the result of a [search](#ViewerSearch). |
 | `Ctrl+U` | Unselect the text |
-| **Shift+Mouse click** | Select text manually. The first mouse click indicates the<br>beginning of the selected area; the second click indicates the end.<br>Use navigation keys after the first click to bring the end position into<br>the view. The end of the selected area may be set before or after the<br>beginning in the text. |
+| **Shift+Mouse click** | Select text manually. The first mouse click indicates the beginning of the selected area; the second click indicates the end.<br>Use navigation keys after the first click to bring the end position into the view. The end of the selected area may be set before or after the beginning in the text. |
 
 
 See also the list of [macro keys](#KeyMacroViewerList) available in the viewer.
@@ -4053,7 +4054,7 @@ For the **User filters** the following commands are available:
 
 | | |
 |---|---|
-| `Ins` | Create a new filter, an empty [filter](#Filter) settings<br>dialog will open for you to set. |
+| `Ins` | Create a new filter, an empty [filter](#Filter) settings dialog will open for you to set. |
 | `F4` | Edit an existing [filter](#Filter). |
 | `F5` | Duplicate an existing [filter](#Filter). |
 | `Del` | Remove a filter. |
@@ -4067,9 +4068,9 @@ masks) the following commands are available:
 `Space`,              Items selected using `Space` or ‘`+`’ are
 | | |
 |---|---|
-| `Plus` | marked by ‘+’. If such items are present<br>then only files that match them will be<br>processed. |
-| `Minus` | Items selected using ‘`-`’ are marked by ‘-’,<br>and files that match then will not be<br>processed. |
-| `I` | and `X`             Similar to `Plus` and `Minus` respectively,<br>but have higher priority when matching. |
+| `Plus` | marked by ‘+’. If such items are present then only files that match them will be processed. |
+| `Minus` | Items selected using ‘`-`’ are marked by ‘-’, and files that match then will not be processed. |
+| `I` | and `X`             Similar to `Plus` and `Minus` respectively, but have higher priority when matching. |
 | `Backspace` | Clear selection from the current item. |
 | `Shift+Backspace` | Clear selection from all items. |
 
@@ -4462,7 +4463,7 @@ wildcards (‘\*’ and ‘?’) and special expressions:
 |---|---|
 | `*` | zero or more characters; |
 | `?` | any single character; |
-| `[cx-z]` | any character enclosed by the brackets.<br>Both separate characters and character intervals<br>are allowed. |
+| `[cx-z]` | any character enclosed by the brackets.<br>Both separate characters and character intervals are allowed. |
 
 
 For example, files ftp.exe, fc.exe and f.ext can be selected using mask
@@ -4561,7 +4562,9 @@ or deselecting items along the way. The action (selection
 or deselection) depends on the state of the item under cursor before the
 click.
 
----
+```
+────────────────
+```
 
 `†` If the **Select folders** option of the
 [Panel settings](#PanelSettings) dialog is off, only files are selected
@@ -4578,7 +4581,7 @@ The following commands can be used to copy, move and rename files and folders:
 | Copy [selected](#SelectFiles) files | `F5` |
 | Copy the file under cursor regardless of selection | `Shift+F5` |
 | Rename or move selected files | `F6` |
-| Rename or move the file under the cursor<br>regardless of selection | `Shift+F6` |
+| Rename or move the file under the cursor regardless of selection | `Shift+F6` |
 | Create [file links](#HardSymLink) | `Alt+F6` |
 
 
@@ -5008,21 +5011,21 @@ form of regular expression like "big\\\\white\/scary".
 | `$` | - the end of string; |
 | `|` | - the alternative. Either expression before or after ‘`|`’ has to match.<br>Example: "\d+\w+\|Hello\d+" means "(\d+\w+)\|(Hello\d+)", not "\d+(\w+\|H)ello\d+". |
 | `()` | - grouping - it is used for references or when replacing matched text. |
-| `[]` | - character class - the metacharacter which matches any character<br>or range of characters enumerated in `[]`. Ranges are defined as [a-z].<br>Metacharacters are not taken into account in character classes. If the first<br>character inside the brackets is ‘`^`’ then this is a negative class. If the ‘`^`’ character itself<br>needs to be added to a class, then it must be either not the first one or escaped by a ‘`\`’. |
+| `[]` | - character class - the metacharacter which matches any character or range of characters enumerated in `[]`. Ranges are defined as [a-z].<br>Metacharacters are not taken into account in character classes. If the first character inside the brackets is ‘`^`’ then this is a negative class. If the ‘`^`’ character itself needs to be added to a class, then it must be either not the first one or escaped by a ‘`\`’. |
 
 
 Except grouping, the parentheses are used for the following operations:
 | | |
 |---|---|
 | `(?:pattern)` | - usual grouping, but it does not get a number. |
-| `(?=pattern)` | - the forward lookup. The matching continues from<br>the same place, but only if the pattern in these parentheses has matched. For<br>example, `\w+(?=\s)` matches the word followed by space character, and the space<br>is not included into the search result. |
-| `(?!pattern)` | - the negation of forward lookup. The matching<br>continues from the same place if the pattern does not match. For example, |
+| `(?=pattern)` | - the forward lookup. The matching continues from the same place, but only if the pattern in these parentheses has matched. For example, `\w+(?=\s)` matches the word followed by space character, and the space is not included into the search result. |
+| `(?!pattern)` | - the negation of forward lookup. The matching continues from the same place if the pattern does not match. For example, |
 | `foo(?!bar)` | matches any "foo" without following "bar". Remember that this |
 
 
 | | |
 |---|---|
-| expression has zero size, which means that `a(?!b)d` matches **ad** because<br>is followed by the character which is not `b` (but `d`), and `d` follows the<br>zero-size expression. | `a` |
+| expression has zero size, which means that `a(?!b)d` matches **ad** because is followed by the character which is not `b` (but `d`), and `d` follows the zero-size expression. | `a` |
 
 
 | | |
@@ -5073,7 +5076,7 @@ the way the special characters are written:
 
 | | |
 |---|---|
-| `.` | - any character except carriage return. If there is “`s`” among<br>the options then dot matches any character. |
+| `.` | - any character except carriage return. If there is “`s`” among the options then dot matches any character. |
 | `\t` | - tab (0x09) |
 | `\n` | - new line (LF, 0x0a) |
 | `\r` | - carriage return (CR, 0x0d) |
@@ -5081,7 +5084,7 @@ the way the special characters are written:
 | `\a` | - bell (0x07) |
 | `\e` | - escape (0x1b) |
 | `\xNNNN` | - hex character, where N - [0-9A-Fa-f]. |
-| `\Q` | - the beginning of metacharacters quoting - the whole quoted<br>text is treated as text itself, not the regular expression |
+| `\Q` | - the beginning of metacharacters quoting - the whole quoted text is treated as text itself, not the regular expression |
 | `\E` | - the end of metacharacters quoting |
 | `\w` | - letter, digit or underscore (‘\_’). |
 | `\W` | - not \w |
@@ -5095,12 +5098,12 @@ the way the special characters are written:
 | `\L` | - not lower case character |
 | `\u` | - upper case character |
 | `\U` | - not upper case character |
-| `\b` | - the word boundary - means that there is a word character to either left or right<br>from the current position, and to the right or left, accordingly, there is a non-word character. |
+| `\b` | - the word boundary - means that there is a word character to either left or right from the current position, and to the right or left, accordingly, there is a non-word character. |
 | `\B` | - not \b |
 | `\A` | - the beginning of the text, disregard the option “m” |
 | `\Z` | - the end of the text, disregard the option “m” |
-| `\O` | - the no-return point. If the matching has passed by this character,<br>it won't roll back and and will return "no match". It can be used in complex expressions<br>after mandatory fragment with quantifier. This special character can be used when<br>big amounts of data are processed.<br>Example:<br>/.\*?name\O=(['"])(.\*?)\1\O.\*?value\O=(['"])(.\*?)\3/<br>Strings containing "name=", but not containing "value=", are processed (in fact, skipped) faster. |
-| `\N` | - reference to earlier matched parentheses. N is a number.<br>Each parentheses except (?:pattern), (?=pattern), (?!pattern), (?\<=pattern) and (?\<!pattern)<br>have a number (in the order of appearance).<br>Example:<br>"(['"])hello\1" matches to "hello" or 'hello'. |
+| `\O` | - the no-return point. If the matching has passed by this character, it won't roll back and and will return "no match". It can be used in complex expressions after mandatory fragment with quantifier. This special character can be used when big amounts of data are processed.<br>Example:<br>/.\*?name\O=(['"])(.\*?)\1\O.\*?value\O=(['"])(.\*?)\3/<br>Strings containing "name=", but not containing "value=", are processed (in fact, skipped) faster. |
+| `\N` | - reference to earlier matched parentheses. N is a number.<br>Each parentheses except (?:pattern), (?=pattern), (?!pattern), (?\<=pattern) and (?\<!pattern) have a number (in the order of appearance).<br>Example:<br>"(['"])hello\1" matches to "hello" or 'hello'. |
 | `\p{name}` | - reference to earlier matched parentheses with the specified **name**. |
 
 

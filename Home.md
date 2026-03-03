@@ -606,28 +606,8 @@ insert the local name of the file with [symbolic links](#HardSymLink) expanded.
 |---|---|
 | Context help | `F1` |
 | Show [user menu](#UserMenu) | `F2` |
-| View<br>If pressed on a file, `Numpad5` and `F3` invoke [internal](#Viewer), external or [associated](#FileAssoc) viewer, depending upon the file type and<br>[Viewer settings](#ViewerSettings). | `Ctrl+Shift+F3, Numpad5, F3` |
-
-
-| | |
-|---|---|
-| `Ctrl+Shift+F3` | always calls internal viewer ignoring file associations.<br>If pressed on a folder, calculates and shows the size of selected folders. |
-
-
-| | |
-|---|---|
-| Edit | `Ctrl+Shift+F4, F4` |
-
-
-| | |
-|---|---|
-| `F4` | invokes [internal](#Editor), external or [associated](#FileAssoc) editor, depending upon the file type and [external editor settings](#EditorSettings). |
-| `Ctrl+Shift+F4` | always calls internal editor ignoring file associations. |
-| `F4` | and `Ctrl+Shift+F4` for directories invoke the change file<br>[attributes](#FileAttrDlg) dialog. |
-
-
-| | |
-|---|---|
+| View<br>If pressed on a file, `Numpad5` and `F3` invoke [internal](#Viewer), external or [associated](#FileAssoc) viewer, depending upon the file type and<br>[Viewer settings](#ViewerSettings).<br>`Ctrl+Shift+F3` always calls internal viewer ignoring file associations.<br>If pressed on a folder, calculates and shows the size of selected folders. | `Ctrl+Shift+F3, Numpad5, F3` |
+| Edit<br>`F4` invokes [internal](#Editor), external or [associated](#FileAssoc) editor, depending upon the file type and [external editor settings](#EditorSettings).<br>`Ctrl+Shift+F4` always calls internal editor ignoring file associations.<br>`F4` and `Ctrl+Shift+F4` for directories invoke the change file [attributes](#FileAttrDlg) dialog. | `Ctrl+Shift+F4, F4` |
 | [Copy](#CopyFiles)<br>Copies files and folders. If you wish to create the destination folder before copying, terminate the name with a backslash. | `F5` |
 | [Rename or move](#CopyFiles)<br>Moves or renames files and folders. If you wish to create the destination folder before moving, terminate the name with a backslash. | `F6` |
 | [Create new folder](#MakeFolder) | `F7` |
@@ -671,16 +651,7 @@ Pressing `Shift+Enter` on "`..`" opens the current directory in the Explorer.
 | | |
 |---|---|
 | Change to the root folder | `Ctrl+\` |
-| Change folder, enter an archive<br>(including an SFX archive)<br>If the cursor points to a directory, pressing `Ctrl+PgDn` changes to that directory. If the cursor points to a file, then, depending on the file type, an [associated command](#FileAssoc) is executed or the archive is opened. | `Ctrl+[Shift+]PgDn` |
-
-
-| | |
-|---|---|
-| `Ctrl+Shift+PgDn` | always opens the archive, regardless of the associated command configuration. |
-
-
-| | |
-|---|---|
+| Change folder, enter an archive<br>(including an SFX archive)<br>If the cursor points to a directory, pressing `Ctrl+PgDn` changes to that directory. If the cursor points to a file, then, depending on the file type, an [associated command](#FileAssoc) is executed or the archive is opened.<br>`Ctrl+Shift+PgDn` always opens the archive, regardless of the associated command configuration. | `Ctrl+[Shift+]PgDn` |
 | Change to the parent folder<br>The behavior in root folders depends on "[Use Ctrl+PgUp to change drive](#InterfSettings)" option. | `Ctrl+PgUp` |
 | Create shortcut to the current folder | `Ctrl+Shift+0…9` |
 | Use folder shortcut | `RightCtrl+0…9` |
@@ -1088,10 +1059,10 @@ Default view modes of the file panel are:
 | **Wide** | File names and sizes are displayed. |
 | **Detailed** | File names, sizes, allocation sizes, last write, creation, access time and attributes are displayed. Fullscreen mode. |
 | **Descriptions** | File names and [file descriptions](#FileDiz) |
-| **Long** | File names, sizes and descriptions. Fullscreen mode.<br>**descriptions** |
+| **Long** **descriptions** | File names, sizes and descriptions. Fullscreen mode. |
 | **File owners** | File names, sizes and owners. |
 | **File links** | File names, sizes and number of hard links. |
-| **Alternative** | File name, size (formatted with commas) and date of the file are displayed.<br>**full** |
+| **Alternative** **full** | File name, size (formatted with commas) and date of the file are displayed. |
 
 
 You can [customize file panel view modes](#PanelViewModes).
@@ -1470,8 +1441,8 @@ See also: common [menu](#MenuCmd) keyboard commands.
 | **Tree settings** | Shows [Tree settings](#TreeSettings) dialog.<br>Available only if [Panel.Tree.TurnOffCompletely](#Panel.Tree.TurnOffCompletely) parameter in [far:config](#FarConfig) is set to “false.” |
 | **Interface settings** | Shows [Interface settings](#InterfSettings) dialog. |
 | **Languages** | Select main and help language.<br>Use "Save setup" to save selected languages.<br>You can [customize UI elements](#CustomizingUI) to you needs and taste. |
-| **Plugins** | Shows ["Plugins configuration"](#PluginsConfig) dialog.<br>**configuration** |
-| **Plugin manager** | Shows [Plugin manager settings](#PluginsManagerSettings) dialog.<br>**settings** |
+| **Plugins** **configuration** | Shows ["Plugins configuration"](#PluginsConfig) dialog. |
+| **Plugin manager** **settings** | Shows [Plugin manager settings](#PluginsManagerSettings) dialog. |
 | **Dialog settings** | Shows [Dialog settings](#DialogSettings) dialog. |
 | **Menu settings** | Shows [Menu settings](#VMenuSettings) dialog. |
 | **Command line settings** | Shows [Command line settings](#CmdlineSettings) dialog. |
@@ -1481,13 +1452,12 @@ See also: common [menu](#MenuCmd) keyboard commands.
 | **Confirmations** | Shows dialog to turn on or off [confirmations](#ConfirmDlg) of some operations. |
 | **File panel modes** | Shows [Edit panel modes](#PanelViewModes) dialog. |
 | **File descriptions** | [File descriptions](#FileDiz) list names and update mode. |
-| **Folder description** | Shows [Folder description files](#FolderDiz) dialog.<br>**files** |
+| **Folder description** **files** | Shows [Folder description files](#FolderDiz) dialog. |
 | **Viewer settings** | External and internal [Viewer](#ViewerSettings) setting. |
 | **Editor settings** | External and internal [Editor](#EditorSettings) settings. |
 | **Code pages** | Shows the [Code pages](#CodePagesMenu) menu. |
 | **Colors** | Shows the [Color groups](#ColorGroups) menu. |
-| **Files highlighting** | Shows [Files highlighting](#Highlight) and sort groups |
-| **and sort groups** | dialog. |
+| **Files highlighting**<br>**and sort groups** | Shows [Files highlighting](#Highlight) and sort groups dialog. |
 | **Save setup** | Save current configuration, colors and screen layout. |
 
 
@@ -1533,7 +1503,7 @@ Look for plugins in [symbolic links](#HardSymLink) as well as in normal director
 
 ### Even if only one plugin found
 
-`Search results (SetFindList)`
+### Search results (SetFindList)
 
 ### Prefix processing
 
@@ -2160,12 +2130,12 @@ as a [mask](#FileMasks):
 
 | | |
 |---|---|
-| **Execute command** | Performed if `Enter` is pressed<br>`(used for Enter)` |
-| **Execute command** | Performed if `Ctrl+PgDn` is pressed<br>`(used for Ctrl+PgDn)` |
-| **View command** | Performed if `F3` is pressed<br>`(used for F3)` |
-| **View command** | Performed if `Alt+F3` is pressed<br>`(used for Alt+F3)` |
-| **Edit command** | Performed if `F4` is pressed<br>`(used for F4)` |
-| **Edit command** | Performed if `Alt+F4` is pressed<br>`(used for Alt+F4)` |
+| **Execute command** **(used for Enter)** | Performed if `Enter` is pressed |
+| **Execute command** **(used for Ctrl+PgDn)** | Performed if `Ctrl+PgDn` is pressed |
+| **View command** **(used for F3)** | Performed if `F3` is pressed |
+| **View command** **(used for Alt+F3)** | Performed if `Alt+F3` is pressed |
+| **Edit command** **(used for F4)** | Performed if `F4` is pressed |
+| **Edit command** **(used for Alt+F4)** | Performed if `Alt+F4` is pressed |
 
 
 The association can be described in the **Description of the association** field.
@@ -2590,19 +2560,12 @@ Can contain any text, including environment variables (e.g. "%USERDOMAIN%\%USERN
 
 | | |
 |---|---|
-| **History in dialog** | Keep history in edit controls of some |
-| **edit controls** | Far dialogs. The previous strings history list can be activated with the mouse or using |
-| `Ctrl+Up` | and `Ctrl+Down`. If you do not wish to track such history, for example due to security reasons, switch this option off. |
-| **Persistent blocks** | Do not remove block selection after moving |
-| **in edit controls** | the cursor in dialog edit controls and command line. |
-| **Del removes blocks** | If a block is selected, pressing Del will |
-| **in edit controls** | not remove the character under cursor, but this block. |
-| **AutoComplete** | Allows to use the AutoComplete function |
-| **in edit controls** | in edit controls that have a history list or in combo boxes. When the option is disabled, you can use the `Ctrl+End` key to autocomplete a line. The autocomplete feature is disabled while a macro is being recorded or executed. |
-| **Backspace deletes** | If the option is on, pressing `BackSpace` |
-| **unchanged text** | in an unchanged edit string deletes the entire text, as if `Del` had been pressed. |
-| **Mouse click outside** | **Right/left mouse click** outside a dialog |
-| **a dialog closes it** | closes the dialog (see [Common](#MiscCmd)).<br>This option allows to switch off this functionality. |
+| **History in dialog**<br>**edit controls** | Keep history in edit controls of some Far dialogs. The previous strings history list can be activated with the mouse or using<br>`Ctrl+Up` and `Ctrl+Down`. If you do not wish to track such history, for example due to security reasons, switch this option off. |
+| **Persistent blocks**<br>**in edit controls** | Do not remove block selection after moving the cursor in dialog edit controls and command line. |
+| **Del removes blocks**<br>**in edit controls** | If a block is selected, pressing Del will not remove the character under cursor, but this block. |
+| **AutoComplete**<br>**in edit controls** | Allows to use the AutoComplete function in edit controls that have a history list or in combo boxes. When the option is disabled, you can use the `Ctrl+End` key to autocomplete a line. The autocomplete feature is disabled while a macro is being recorded or executed. |
+| **Backspace deletes**<br>**unchanged text** | If the option is on, pressing `BackSpace` in an unchanged edit string deletes the entire text, as if `Del` had been pressed. |
+| **Mouse click outside**<br>**a dialog closes it** | **Right/left mouse click** outside a dialog closes the dialog (see [Common](#MiscCmd)).<br>This option allows to switch off this functionality. |
 
 
 See also the list of [macro keys](#KeyMacroDialogList), available in dialogs.
@@ -2722,7 +2685,7 @@ saved path.
 Prompt elements can be highlighted with **colors**.
 
 Format:<br>
-`([[T]FFFFFFFF][:[T]BBBBBBBB][:style[:[T]UUUUUUUU]])`, where:
+**([[T]FFFFFFFF][:[T]BBBBBBBB][:style[:[T]UUUUUUUU]])**, where:
 
 ### FFFFFFFF
 
@@ -2765,11 +2728,11 @@ Examples:
 
 | | |
 |---|---|
-| `(E)` | ${\colorbox{#000000}{\color{#ffff00}\text{\ Bright\ yellow\ text\ on\ default\ background\ \ \ \ }}}$ |
-| `(:F)` | ${\colorbox{#ffffff}{\color{#c0c0c0}\text{\ Default\ text\ on\ white\ background\ \ \ \ \ \ \ \ \ \ \ \ }}}$ |
-| `(B:C)` | ${\colorbox{#ff0000}{\color{#00ffff}\text{\ Bright\ blue\ text\ on\ bright\ red\ background\ \ \ }}}$ |
-| `()` | ${\colorbox{#000000}{\color{#c0c0c0}\text{\ Default\ text\ on\ default\ background\ \ \ \ \ \ \ \ \ \ }}}$ |
-| `(T00CCCC:TE34234)` | ${\colorbox{#E34234}{\color{#00CCCC}\text{\ Robin\ egg\ blue\ text\ on\ Vermilion\ background\ }}}$ |
+| **(E)** | ${\colorbox{#000000}{\color{#ffff00}\text{\ Bright\ yellow\ text\ on\ default\ background\ \ \ \ }}}$ |
+| **(:F)** | ${\colorbox{#ffffff}{\color{#c0c0c0}\text{\ Default\ text\ on\ white\ background\ \ \ \ \ \ \ \ \ \ \ \ }}}$ |
+| **(B:C)** | ${\colorbox{#ff0000}{\color{#00ffff}\text{\ Bright\ blue\ text\ on\ bright\ red\ background\ \ \ }}}$ |
+| **()** | ${\colorbox{#000000}{\color{#c0c0c0}\text{\ Default\ text\ on\ default\ background\ \ \ \ \ \ \ \ \ \ }}}$ |
+| **(T00CCCC:TE34234)** | ${\colorbox{#E34234}{\color{#00CCCC}\text{\ Robin\ egg\ blue\ text\ on\ Vermilion\ background\ }}}$ |
 
 
 The specified color will be active till the end of the prompt or the next color entry.
@@ -3319,7 +3282,7 @@ To save edited file with another name press `Shift+F2` and specify
 new name, code page and End of Line characters format.
 
 If file has been edited in one of the following code pages: UTF-8,
-UTF-16 (Little endian) or UTF-16 (Big endian), then if the option `Add signature (BOM)` is on,
+UTF-16 (Little endian) or UTF-16 (Big endian), then if the option **Add signature (BOM)** is on,
 the appropriate marker is inserted into the beginning of the file, which
 helps applications to identify the code page of this file.
 
@@ -3329,15 +3292,18 @@ You can also specify the format of the line break characters:
 
 Do not change the line break characters.
 
-`Dos/Windows format (CR LF)`<br>
+### Dos/Windows format (CR LF)
+
 Line breaks will be represented as a two-character sequence -
 Carriage Return and Line Feed (CR LF), as used in Dos/Windows.
 
-`Unix format (LF)`<br>
+### Unix format (LF)
+
 Line breaks will be represented as a single character - Line
 Feed (LF), as used in Unix.
 
-`Mac format (CR)`<br>
+### Mac format (CR)
+
 Line breaks will be represented as a single character - Carriage
 Return (CR), as used in Mac OS.
 
@@ -3992,7 +3958,7 @@ one of them. You cannot clear the **Sparse** attribute in Windows 2000/XP/2003. 
 Windows Server 2012.
 
 For [symbolic links](#HardSymLink) the dialog will display the path where it refers to.
-If this information is not available, then the "`(data not available)`" message will be shown.
+If this information is not available, then the "**(data not available)**" message will be shown.
 
 ### File date and time
 
@@ -4303,7 +4269,8 @@ This menu allows to select colors for different interface items or to choose one
 
 Set the colors to default values, expressed as indices in the console palette.
 
-`Default (RGB)`<br>
+### Default (RGB)
+
 Set the colors to default values, expressed as colors in RGB space, normally used for the corresponding console palette indices.<br>
 Unlike the indices in the console palette, the RGB values are device-independent and will look the same in any terminal.<br>
 For example, the default **index** value of panels background is `1`, which is usually, but not necessarily, mapped to some unspecified shade of blue.<br>
@@ -4636,7 +4603,7 @@ Possible values:<br>
 - **Skip** - target files will not be replaced;<br>
 - **Rename** - existing target files will stay unchanged, copied files will be renamed;<br>
 - **Append** - target file will be appended with the file being copied;<br>
-- `Only newer file(s)` - only files with the newer write date and time
+- **Only newer file(s)** - only files with the newer write date and time
 will be copied;<br>
 - **Also ask on R/O files** - controls whether an additional confirmation
 dialog should be displayed for the read-only files.
@@ -5010,17 +4977,14 @@ form of regular expression like "big\\\\white\/scary".
 | `^` | - the beginning of string; |
 | `$` | - the end of string; |
 | `|` | - the alternative. Either expression before or after ‘`|`’ has to match.<br>Example: "\d+\w+\|Hello\d+" means "(\d+\w+)\|(Hello\d+)", not "\d+(\w+\|H)ello\d+". |
-| `()` | - grouping - it is used for references or when replacing matched text. |
+| **()** | - grouping - it is used for references or when replacing matched text. |
 | `[]` | - character class - the metacharacter which matches any character or range of characters enumerated in `[]`. Ranges are defined as [a-z].<br>Metacharacters are not taken into account in character classes. If the first character inside the brackets is ‘`^`’ then this is a negative class. If the ‘`^`’ character itself needs to be added to a class, then it must be either not the first one or escaped by a ‘`\`’. |
 
 
 Except grouping, the parentheses are used for the following operations:
 | | |
 |---|---|
-| `(?:pattern)` | - usual grouping, but it does not get a number. |
-| `(?=pattern)` | - the forward lookup. The matching continues from the same place, but only if the pattern in these parentheses has matched. For example, `\w+(?=\s)` matches the word followed by space character, and the space is not included into the search result. |
-| `(?!pattern)` | - the negation of forward lookup. The matching continues from the same place if the pattern does not match. For example, |
-| `foo(?!bar)` | matches any "foo" without following "bar". Remember that this |
+| `(?:pattern)`<br>`(?=pattern)`<br>`(?!pattern)`<br>`foo(?!bar)` | - usual grouping, but it does not get a number. - the forward lookup. The matching continues from the same place, but only if the pattern in these parentheses has matched. For example, `\w+(?=\s)` matches the word followed by space character, and the space is not included into the search result. - the negation of forward lookup. The matching continues from the same place if the pattern does not match. For example, matches any "foo" without following "bar". Remember that this |
 
 
 | | |
@@ -5030,8 +4994,7 @@ Except grouping, the parentheses are used for the following operations:
 
 | | |
 |---|---|
-| `(?<=pattern)` | - the backward lookup. Unfortunately, the pattern must have fixed length. |
-| `(?<!pattern)` | - the negation of backward lookup. The same restriction. |
+| `(?<=pattern)`<br>`(?<!pattern)` | - the backward lookup. Unfortunately, the pattern must have fixed length. - the negation of backward lookup. The same restriction. |
 | `(?{name}pattern)` | - group with a name. The name must contain only word characters (`\w`) and spaces (`\s`). |
 
 
@@ -5046,14 +5009,7 @@ Any character, group or class can be followed by a quantifier:
 | `*` | - Match 0 or more times, greedily. |
 | `*?` | - Match 0 or more times, not greedily. |
 | `+` | - Match 1 or more times, greedily. |
-| `+?` | - Match 1 or more times, not greedily |
-| `{n}` | - Match exactly n times. |
-| `{n,}` | - Match at least n times, greedily. |
-| `{n,}?` | - Match at least n times, not greedily. |
-| `{n,m}` | - Match at least n but not more than m times, greedily. |
-| `{n,m}?` | - Match at least n but not more than m times, not greedily. |
-| `{,m}` | - equals to {0,m} |
-| `{,m}?` | - equals to {0,m}? |
+| `+?`<br>`{n}`<br>`{n,}`<br>`{n,}?`<br>`{n,m}`<br>`{n,m}?`<br>`{,m}`<br>`{,m}?` | - Match 1 or more times, not greedily - Match exactly n times. - Match at least n times, greedily. - Match at least n times, not greedily. - Match at least n but not more than m times, greedily. - Match at least n but not more than m times, not greedily. - equals to {0,m} - equals to {0,m}? |
 
 
 ### "Greedy" and "not greedy" quantifiers
@@ -5076,29 +5032,15 @@ the way the special characters are written:
 
 | | |
 |---|---|
-| `.` | - any character except carriage return. If there is “`s`” among the options then dot matches any character. |
-| `\t` | - tab (0x09) |
-| `\n` | - new line (LF, 0x0a) |
-| `\r` | - carriage return (CR, 0x0d) |
-| `\f` | - form feed (0x0c) |
-| `\a` | - bell (0x07) |
-| `\e` | - escape (0x1b) |
-| `\xNNNN` | - hex character, where N - [0-9A-Fa-f]. |
+| `.`<br>`\t`<br>`\n`<br>`\r`<br>`\f`<br>`\a`<br>`\e`<br>`\xNNNN` | - any character except carriage return. If there is “`s`” among the options then dot matches any character. - tab (0x09) - new line (LF, 0x0a) - carriage return (CR, 0x0d) - form feed (0x0c) - bell (0x07) - escape (0x1b) - hex character, where N - [0-9A-Fa-f]. |
 | `\Q` | - the beginning of metacharacters quoting - the whole quoted text is treated as text itself, not the regular expression |
-| `\E` | - the end of metacharacters quoting |
-| `\w` | - letter, digit or underscore (‘\_’). |
-| `\W` | - not \w |
-| `\s` | - space character (tab/space/LF/CR). |
-| `\S` | - not \s |
-| `\d` | - digit |
-| `\D` | - not digit |
-| `\i` | - letter |
-| `\I` | - not letter |
-| `\l` | - lower case character |
-| `\L` | - not lower case character |
-| `\u` | - upper case character |
-| `\U` | - not upper case character |
-| `\b` | - the word boundary - means that there is a word character to either left or right from the current position, and to the right or left, accordingly, there is a non-word character. |
+| `\E`<br>`\w` | - the end of metacharacters quoting - letter, digit or underscore (‘\_’). |
+| `\W`<br>`\s` | - not \w - space character (tab/space/LF/CR). |
+| `\S`<br>`\d` | - not \s - digit |
+| `\D`<br>`\i` | - not digit - letter |
+| `\I`<br>`\l` | - not letter - lower case character |
+| `\L`<br>`\u` | - not lower case character - upper case character |
+| `\U`<br>`\b` | - not upper case character - the word boundary - means that there is a word character to either left or right from the current position, and to the right or left, accordingly, there is a non-word character. |
 | `\B` | - not \b |
 | `\A` | - the beginning of the text, disregard the option “m” |
 | `\Z` | - the end of the text, disregard the option “m” |
